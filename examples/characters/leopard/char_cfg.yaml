@@ -1,0 +1,63 @@
+height: 387
+width: 580
+
+skeleton:
+  # torso chain
+  - loc: [290, 220]
+    name: root
+    parent: null
+  - loc: [300, 210]
+    name: hip
+    parent: root
+  - loc: [330, 185]
+    name: torso
+    parent: hip
+  - loc: [430, 160]
+    name: neck
+    parent: torso
+  - loc: [505, 150]
+    name: head
+    parent: neck
+
+  # FRONT legs (note: retarget wants hip_f / knee_f / foot_f)
+  - loc: [265, 215]
+    name: right_hip_f
+    parent: torso
+  - loc: [245, 255]
+    name: right_knee_f
+    parent: right_hip_f
+  - loc: [235, 300]
+    name: right_foot_f
+    parent: right_knee_f
+
+  - loc: [450, 205]
+    name: left_hip_f
+    parent: torso
+  - loc: [500, 240]
+    name: left_knee_f
+    parent: left_hip_f
+  - loc: [540, 280]
+    name: left_foot_f
+    parent: left_knee_f
+
+  # BACK legs (hip_b / knee_b / foot_b)
+  - loc: [255, 225]
+    name: right_hip_b
+    parent: root
+  - loc: [235, 270]
+    name: right_knee_b
+    parent: right_hip_b
+  - loc: [225, 325]
+    name: right_foot_b
+    parent: right_knee_b
+
+  - loc: [350, 235]
+    name: left_hip_b
+    parent: root
+  - loc: [390, 285]
+    name: left_knee_b
+    parent: left_hip_b
+  - loc: [430, 340]
+    name: left_foot_b
+    parent: left_knee_b
+
